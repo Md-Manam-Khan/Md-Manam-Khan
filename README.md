@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Assalamualaikum, I'm Md. Manam Khan 👋
@@ -38,26 +39,37 @@ The way I see it: solve problems → learn the underlying concepts → build som
 ### 📌 Featured Projects
 
 **[UniVerse](https://github.com/Md-Manam-Khan/UniVerse)** — Android application
+
 A university communication app for students, teachers, and admins — real-time messaging, live notices, an admin dashboard, and Firebase-backed sync. Built as an OOP Sessional project at BAUST.
+
 `Java` `Android Studio` `Firebase Realtime Database` `SharedPreferences`
+
 > Coursework project — the README documents known security limitations, and it isn't production-ready.
 
 **[CakeCraft](https://github.com/Md-Manam-Khan/CakeCraft)** — Full-stack web app
+
 A cake-ordering platform with customer accounts, cake customization, order tracking, and an admin panel for stock and order management. Started as a Software Development Project 1 (CSE 364) assignment.
+
 `PHP` `MySQL` `HTML/CSS` `Session-based Auth`
 
 **[Manam-Tosser](https://github.com/Md-Manam-Khan/Manam-Tosser)** — Interactive browser game (PWA)
+
 A canvas-rendered spinning wheel game with Regular Spin, Ranked Elimination, and Best-of-3 modes — installable offline as a PWA, no external frameworks.
+
 `HTML5 Canvas` `Vanilla JavaScript` `Service Worker`
 
 **[Problem-Solving](https://github.com/Md-Manam-Khan/Problem-Solving)** — Competitive programming archive
+
 A personal record of problems solved across Codeforces, Beecrowd, CSES, and HackerRank — covering data structures, algorithms, and math-based problem solving.
+
 `C++` `DSA`
 
 **[Academic-Projects](https://github.com/Md-Manam-Khan/Academic-Projects)** — University coursework archive
+
 Course and session-based projects from BAUST, including Bakery-Database, Manam-Cake-World, and Marriage-Registration.
 
 **[Practice-Projects](https://github.com/Md-Manam-Khan/Practice-Projects)** — Independent practice repo
+
 Self-made projects built outside of coursework purely to practice and experiment — currently home to Toss_Simulator. Not polished portfolio pieces, just proof of consistent independent practice.
 
 ---
@@ -130,7 +142,7 @@ Self-made projects built outside of coursework purely to practice and experiment
     <img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank"/>
   </a>
   <a href="https://atcoder.jp/users/Manam_Wildfire">
-    <img src="https://img.shields.io/badge/AtCoder-222222?style=flat-square&logo=atcoder&logoColor=white" alt="AtCoder"/>
+    <img src="https://img.shields.io/badge/AtCoder-222222?style=flat-square" alt="AtCoder"/>
   </a>
   <a href="https://leetcode.com/u/Manam_the_Wildfire/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/>
