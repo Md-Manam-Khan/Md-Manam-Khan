@@ -1,11 +1,18 @@
 from pathlib import Path
 
-SITES = ["Codeforces", "CodeChef", "LeetCode", "Beecrowd",
-         "Contests", "HackerRank", "CSES"]
+COLORS = {
+    "Codeforces": "#3b82f6",
+    "CodeChef": "#f59e0b",
+    "LeetCode": "#facc15",
+    "Beecrowd": "#a855f7",
+    "Contests": "#ef4444",
+    "HackerRank": "#22c55e",
+    "CSES": "#06b6d4",
+}
 CODE = {".cpp", ".c", ".java", ".py"}
 
 counts = {}
-for site in SITES:
+for site in COLORS:
     files = Path("archive", site).rglob("*")
     counts[site] = sum(f.suffix.lower() in CODE for f in files)
 
@@ -20,9 +27,10 @@ svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="495" height="270" '
 y = 65
 for site, n in sorted(counts.items(), key=lambda item: item[1], reverse=True):
     width = n / biggest * 300
-    svg.append(f'<text x="25" y="{y + 10}" fill="#38bdae">{site}</text>')
-    svg.append(f'<rect x="120" y="{y}" width="{width}" height="12" rx="3" fill="#bf91f3"/>')
-    svg.append(f'<text x="{128 + width}" y="{y + 11}" fill="#38bdae">{n}</text>')
+    color = COLORS[site]
+    svg.append(f'<text x="25" y="{y + 10}" fill="{color}">{site}</text>')
+    svg.append(f'<rect x="120" y="{y}" width="{width}" height="12" rx="3" fill="{color}"/>')
+    svg.append(f'<text x="{128 + width}" y="{y + 11}" fill="{color}">{n}</text>')
     y += 28
 
 svg.append('</svg>')
