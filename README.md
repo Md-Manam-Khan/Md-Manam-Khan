@@ -210,6 +210,8 @@ A collection of browser-based games developed through personal planning, experim
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Md-Manam-Khan&theme=tokyonight&hide_border=false&layout=compact&langs_count=8&cache_seconds=86400" />
 
+<img src="./assets/solved-stats.svg" alt="Solutions per platform" />
+
 </div>
 
 ---
