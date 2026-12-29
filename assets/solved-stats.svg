@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="270" font-family="Segoe UI, sans-serif" font-size="13">
 <rect width="495" height="270" rx="5" fill="#1a1b27" stroke="#e4e2e2"/>
 <text x="25" y="35" font-size="18" fill="#70a5fd">Solutions Archived: 555</text>
-<text x="25" y="75" fill="#38bdae">Codeforces</text>
-<rect x="120" y="65" width="300.0" height="12" rx="3" fill="#bf91f3"/>
-<text x="428.0" y="76" fill="#38bdae">208</text>
-<text x="25" y="103" fill="#38bdae">CodeChef</text>
-<rect x="120" y="93" width="287.0192307692308" height="12" rx="3" fill="#bf91f3"/>
-<text x="415.0192307692308" y="104" fill="#38bdae">199</text>
-<text x="25" y="131" fill="#38bdae">LeetCode</text>
-<rect x="120" y="121" width="125.48076923076924" height="12" rx="3" fill="#bf91f3"/>
-<text x="253.48076923076923" y="132" fill="#38bdae">87</text>
-<text x="25" y="159" fill="#38bdae">Beecrowd</text>
-<rect x="120" y="149" width="53.36538461538462" height="12" rx="3" fill="#bf91f3"/>
-<text x="181.3653846153846" y="160" fill="#38bdae">37</text>
-<text x="25" y="187" fill="#38bdae">Contests</text>
-<rect x="120" y="177" width="15.865384615384615" height="12" rx="3" fill="#bf91f3"/>
-<text x="143.8653846153846" y="188" fill="#38bdae">11</text>
-<text x="25" y="215" fill="#38bdae">HackerRank</text>
-<rect x="120" y="205" width="11.538461538461538" height="12" rx="3" fill="#bf91f3"/>
-<text x="139.53846153846155" y="216" fill="#38bdae">8</text>
-<text x="25" y="243" fill="#38bdae">CSES</text>
-<rect x="120" y="233" width="7.211538461538462" height="12" rx="3" fill="#bf91f3"/>
-<text x="135.21153846153845" y="244" fill="#38bdae">5</text>
+<text x="25" y="75" fill="#3b82f6">Codeforces</text>
+<rect x="120" y="65" width="300.0" height="12" rx="3" fill="#3b82f6"/>
+<text x="428.0" y="76" fill="#3b82f6">208</text>
+<text x="25" y="103" fill="#f59e0b">CodeChef</text>
+<rect x="120" y="93" width="287.0192307692308" height="12" rx="3" fill="#f59e0b"/>
+<text x="415.0192307692308" y="104" fill="#f59e0b">199</text>
+<text x="25" y="131" fill="#facc15">LeetCode</text>
+<rect x="120" y="121" width="125.48076923076924" height="12" rx="3" fill="#facc15"/>
+<text x="253.48076923076923" y="132" fill="#facc15">87</text>
+<text x="25" y="159" fill="#a855f7">Beecrowd</text>
+<rect x="120" y="149" width="53.36538461538462" height="12" rx="3" fill="#a855f7"/>
+<text x="181.3653846153846" y="160" fill="#a855f7">37</text>
+<text x="25" y="187" fill="#ef4444">Contests</text>
+<rect x="120" y="177" width="15.865384615384615" height="12" rx="3" fill="#ef4444"/>
+<text x="143.8653846153846" y="188" fill="#ef4444">11</text>
+<text x="25" y="215" fill="#22c55e">HackerRank</text>
+<rect x="120" y="205" width="11.538461538461538" height="12" rx="3" fill="#22c55e"/>
+<text x="139.53846153846155" y="216" fill="#22c55e">8</text>
+<text x="25" y="243" fill="#06b6d4">CSES</text>
+<rect x="120" y="233" width="7.211538461538462" height="12" rx="3" fill="#06b6d4"/>
+<text x="135.21153846153845" y="244" fill="#06b6d4">5</text>
 </svg>
