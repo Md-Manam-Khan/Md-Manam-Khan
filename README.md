@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Assalamualaikum, I'm Md. Manam Khan 👋
@@ -38,39 +37,76 @@ The way I see it: solve problems → learn the underlying concepts → build som
 
 ### 📌 Featured Projects
 
-**[UniVerse](https://github.com/Md-Manam-Khan/UniVerse)** — Android application
+**[CakeCraft](https://github.com/Md-Manam-Khan/CakeCraft)** — Full-stack web application
 
-A university communication app for students, teachers, and admins — real-time messaging, live notices, an admin dashboard, and Firebase-backed sync. Built as an OOP Sessional project at BAUST.
+A full-stack cake-ordering platform where customers can customize cakes, view dynamically calculated prices, place orders, and track deliveries. Includes an admin panel for managing inventory, menu, prices, and orders, alongside a dedicated rider panel for delivery management and updates.
+
+Started as a Software Development Project 1 (CSE 364) assignment and developed into a more complete database-driven application.
+
+`PHP` `MySQL` `HTML/CSS` `Session-based Authentication`
+
+**[UniVerse](https://github.com/Md-Manam-Khan/UniVerse)** — Android university communication application
+
+An Android application designed to connect university students, teachers, and administrators through user profiles, search, real-time messaging, live notices, and administrative controls. Uses Firebase Realtime Database for cloud synchronization and communication.
+
+Built as an OOP Sessional project at BAUST.
 
 `Java` `Android Studio` `Firebase Realtime Database` `SharedPreferences`
 
-> Coursework project — the README documents known security limitations, and it isn't production-ready.
-
-**[CakeCraft](https://github.com/Md-Manam-Khan/CakeCraft)** — Full-stack web app
-
-A cake-ordering platform with customer accounts, cake customization, order tracking, and an admin panel for stock and order management. Started as a Software Development Project 1 (CSE 364) assignment.
-
-`PHP` `MySQL` `HTML/CSS` `Session-based Auth`
-
-**[Manam-Tosser](https://github.com/Md-Manam-Khan/Manam-Tosser)** — Interactive browser game (PWA)
-
-A canvas-rendered spinning wheel game with Regular Spin, Ranked Elimination, and Best-of-3 modes — installable offline as a PWA, no external frameworks.
-
-`HTML5 Canvas` `Vanilla JavaScript` `Service Worker`
+> Coursework project — the README documents known security limitations. It is not production-ready.
 
 **[Problem-Solving](https://github.com/Md-Manam-Khan/Problem-Solving)** — Competitive programming archive
 
-A personal record of problems solved across Codeforces, Beecrowd, CSES, and HackerRank — covering data structures, algorithms, and math-based problem solving.
+A growing archive of my competitive programming solutions, organized by online judges, problem categories, and contests. Includes problems from Codeforces, CodeChef, Beecrowd, CSES, HackerRank, and LeetCode, along with contest solutions, a C++ template, and a competitive programming handbook.
 
-`C++` `DSA`
+A personal record of my progress in algorithmic thinking, data structures, mathematics, and problem solving.
 
-**[Academic-Projects](https://github.com/Md-Manam-Khan/Academic-Projects)** — University coursework archive
+`C++` `Data Structures` `Algorithms` `Competitive Programming`
 
-Course and session-based projects from BAUST, including Bakery-Database, Manam-Cake-World, and Marriage-Registration.
+**[Practice-Projects](https://github.com/Md-Manam-Khan/Practice-Projects)** — Independent programming projects
 
-**[Practice-Projects](https://github.com/Md-Manam-Khan/Practice-Projects)** — Independent practice repo
+A collection of self-developed projects built outside academic coursework to practice programming, experiment with ideas, and improve through implementation.
 
-Self-made projects built outside of coursework purely to practice and experiment — currently home to Toss_Simulator. Not polished portfolio pieces, just proof of consistent independent practice.
+Currently organized into:
+
+- **Email_Registration** — Email registration project.
+- **Number_Guessing_Game** — Classic number guessing game implemented in C++.
+- **SmartyCalc** — Multi-file C++ console calculator.
+- **Toss_Simulator** — Multi-file C++ coin toss simulator with multiple game modes and result logging.
+
+These projects represent independent practice, experimentation, and gradual improvement rather than polished commercial applications.
+
+`C++` `OOP` `Multi-file Projects` `Problem Solving`
+
+**[Programming-Languages](https://github.com/Md-Manam-Khan/Programming-Languages)** — Programming language learning archive
+
+A structured collection of programming examples, exercises, and small projects organized into language-specific directories. It documents my learning journey across different programming paradigms and technologies.
+
+Currently includes:
+
+- **C** — 216 numbered exercises covering programming fundamentals, pointers, structures, files, and dynamic memory allocation.
+- **C++** — Object-oriented programming examples covering classes, constructors, inheritance, polymorphism, and related concepts.
+- **Java** — 93 examples covering fundamentals, OOP, collections, generics, streams, concurrency, networking, JDBC, and more.
+- **8086 Assembly** — 21 MASM/TASM-style DOS programming exercises.
+- **Web Development** — HTML and CSS practice exercises and projects.
+
+`C` `C++` `Java` `8086 Assembly` `HTML` `CSS`
+
+**[AI-Assisted-Projects](https://github.com/Md-Manam-Khan/AI-Assisted-Projects)** — Browser-based games
+
+A collection of browser-based games developed through personal planning, experimentation, implementation, and AI-assisted development. Both projects have their own source directories, documentation, and live playable versions.
+
+**[Orbit Hopper](https://github.com/Md-Manam-Khan/AI-Assisted-Projects/tree/main/Orbit-Hopper)** — One-tap arcade game where players orbit an anchor, release, latch onto the next anchor, and avoid hazards.
+
+🎮 **[▶ Play Orbit Hopper](https://md-manam-khan.github.io/AI-Assisted-Projects/Orbit-Hopper/)**
+
+**[Manam Tosser](https://github.com/Md-Manam-Khan/AI-Assisted-Projects/tree/main/Manam-Tosser)** — Interactive spinning-wheel game featuring Regular Spin, Ranked Elimination, and Best-of-3 modes.
+
+🎮 **[▶ Play Manam Tosser](https://md-manam-khan.github.io/AI-Assisted-Projects/Manam-Tosser/)**
+
+🌐 **[Open the Game Collection](https://md-manam-khan.github.io/AI-Assisted-Projects/)**
+
+`HTML5` `CSS3` `Vanilla JavaScript` `HTML5 Canvas` `Progressive Web Apps` `Service Workers`
 
 ---
 
