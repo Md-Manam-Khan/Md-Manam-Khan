@@ -1,0 +1,27 @@
+name: Update solved stats
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: solved-stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/checkout@v5
+        with:
+          repository: Md-Manam-Khan/Problem-Solving
+          path: archive
+      - run: python3 scripts/make_stats.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/solved-stats.svg
+          git diff --cached --quiet || (git commit -m "Update solved stats" && git push)
