@@ -168,7 +168,7 @@ A collection of browser-based games developed through personal planning, experim
 ### 🏆 Competitive Programming Profiles
 
 <p align="left">
-  <a href="https://codeforces.com/profile/Nightwing_79">
+  <a href="https://codeforces.com/profile/ManamTheWildfire">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces"/>
   </a>
   <a href="https://judge.beecrowd.com/en/profile/1208838">
