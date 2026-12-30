@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="270" font-family="Segoe UI, sans-serif" font-size="13">
 <rect width="495" height="270" rx="5" fill="#1a1b27" stroke="#e4e2e2"/>
-<text x="25" y="35" font-size="18" fill="#70a5fd">Solutions Archived: 555</text>
+<text x="25" y="35" font-size="18" fill="#70a5fd">Solutions Archived: 556</text>
 <text x="25" y="75" fill="#3b82f6">Codeforces</text>
 <rect x="120" y="65" width="300.0" height="12" rx="3" fill="#3b82f6"/>
 <text x="428.0" y="76" fill="#3b82f6">208</text>
@@ -20,6 +20,6 @@
 <rect x="120" y="205" width="11.538461538461538" height="12" rx="3" fill="#22c55e"/>
 <text x="139.53846153846155" y="216" fill="#22c55e">8</text>
 <text x="25" y="243" fill="#06b6d4">CSES</text>
-<rect x="120" y="233" width="7.211538461538462" height="12" rx="3" fill="#06b6d4"/>
-<text x="135.21153846153845" y="244" fill="#06b6d4">5</text>
+<rect x="120" y="233" width="8.653846153846155" height="12" rx="3" fill="#06b6d4"/>
+<text x="136.65384615384616" y="244" fill="#06b6d4">6</text>
 </svg>
