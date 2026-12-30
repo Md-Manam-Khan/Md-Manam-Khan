@@ -47,13 +47,13 @@ Started as a Software Development Project 1 (CSE 364) assignment and developed i
 
 **[UniVerse](https://github.com/Md-Manam-Khan/UniVerse)** — Android university communication application
 
-An Android application designed to connect university students, teachers, and administrators through user profiles, search, real-time messaging, live notices, and administrative controls. Uses Firebase Realtime Database for cloud synchronization and communication.
+An Android application designed to connect university students, teachers, and administrators through user profiles, search, real-time messaging, live notices, and administrative controls. Uses Firebase Authentication for login and Firebase Realtime Database for cloud synchronization and communication. Accounts are created by the admin in the Firebase console, with no self sign-up.
 
 Built as an OOP Sessional project at BAUST.
 
-`Java` `Android Studio` `Firebase Realtime Database` `SharedPreferences`
+`Java` `Android Studio` `Firebase Authentication` `Firebase Realtime Database` `SharedPreferences`
 
-> Coursework project — the README documents known security limitations. It is not production-ready.
+> Coursework project — accounts are managed in the Firebase console, and the README documents the known limitations. It is not production-ready.
 
 **[Problem-Solving](https://github.com/Md-Manam-Khan/Problem-Solving)** — Competitive programming archive
 
